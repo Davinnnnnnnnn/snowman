@@ -4,7 +4,7 @@
 
 바탕화면 아래쪽에 눈이 쌓이고, 커서로 눈을 굴려 눈사람을 만드는 Windows용 장난감입니다.
 
-## [⬇ DesktopSnowman.exe 내려받기 (약1MB)](https://github.com/Davinnnnnnnnn/snowman/raw/main/DesktopSnowman.exe)
+## [⬇ DesktopSnowman.exe 내려받기 (약1MB)](https://github.com/Davinnnnnnnnn/snowman/releases/latest/download/DesktopSnowman.exe)
 
 내려받아 더블클릭하면 바로 켜집니다. 설치도, 관리자 권한도 필요 없습니다. (Windows 10·11 전용, **Mac에서는 실행되지 않습니다.**)
 
