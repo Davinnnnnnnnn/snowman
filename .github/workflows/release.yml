@@ -1,0 +1,15 @@
+# Pushing a tag such as v1.2 publishes DesktopSnowman.exe as a release.
+name: release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: gh release create "$GITHUB_REF_NAME" DesktopSnowman.exe --title "바탕화면 눈사람 $GITHUB_REF_NAME" --notes "DesktopSnowman.exe를 받아 더블클릭하면 켜집니다. Windows 10·11 전용입니다."
+        env:
+          GH_TOKEN: ${{ github.token }}
