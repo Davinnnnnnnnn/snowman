@@ -23,19 +23,20 @@ static class Clips {
             if (c == 2) { Put(w, 45, 13.3f, 11.2f); K(0, P(300, 60)); K(0.6, P(300, 60)); K(1, P(312, f - 5)); K(2.9, P(120, f - 6)); K(3.4, P(120, f - 6)); K(4, P(170, 60)); K(4.6, P(170, 60)); end = 4.6f; }
             if (c == 3) {
                 Put(w, 90, 16); Put(w, 165, 13.5f); Put(w, 215, 11.3f); Put(w, 262, 9.5f); double t = 0.4; K(0, P(165, 60));
-                for (int i = 1; i < 4; i++) { K(t, Top(1, 0)); K(t + 0.1, Top(1, 0), true); K(t + 0.5, P(140, 22), true); K(t + 1.05, Top(0, i == 1 ? 25 : i == 2 ? 21 : 18), true); K(t + 1.25, Top(0, i == 1 ? 25 : i == 2 ? 21 : 18)); K(t + 1.7, P(190, 45)); K(t + 2.4, P(190, 45)); t += 2.8; }
-                K(t + 0.6, P(200, 45)); end = (float)t + 0.6f;
+                for (int i = 1; i < 4; i++) { K(t, Top(1, 0)); K(t + 0.1, Top(1, 0), true); K(t + 0.5, P(140, 22), true); K(t + 1.05, Top(0, i == 1 ? 25 : i == 2 ? 21 : 18), true); K(t + 1.25, Top(0, i == 1 ? 25 : i == 2 ? 21 : 18)); K(t + 1.5, P(190, 45)); K(t + 1.85, P(190, 45)); t += 1.9; }
+                K(t + 0.6, P(200, 45)); end = (float)t + 0.25f;
             }
             if (c == 4) { Put(w, 245, 15, 12.5f, 10); Put(w, 55, 11); Put(w, 95, 11); double t = 0.4; K(0, P(80, 60));
                 for (int i = 0; i < 2; i++) { K(t, Top(1, 0)); K(t + 0.1, Top(1, 0), true); K(t + 0.6, P(40, 62), true); K(t + 0.75, P(40, 62), true); K(t + (i == 0 ? 1.18 : 0.93), P(i == 0 ? 190 : 215, i == 0 ? 48 : 70), i == 0); K(t + 1.2, P(i == 0 ? 195 : 225, 40)); K(t + 2.1, P(120, 60)); t += 2.3; } end = 5.4f; K(6, P(120, 60)); }
-            if (c == 5) { Put(w, 150, 15, 12.5f, 10); K(0, P(230, 50)); K(0.7, Top(0, -14)); K(0.9, Top(0, -14), true); K(1, Top(0, -14)); K(2.6, Top(0, -14)); K(2.8, P(150, 82), true); K(3.0, P(150, 82), true); K(3.4, P(235, 60), true); K(3.6, P(235, 60)); K(5, P(235, 60)); }
-            if (c == 6) { Put(w, 45, 13.3f, 11.2f); K(0, P(180, f - 40)); K(0.5, P(180, f - 12)); K(0.7, P(180, f - 12), false, 1); K(1.8, P(180, f - 12)); K(2.6, P(180, f - 12), false, -1); K(4.3, P(180, f - 12)); K(5.2, P(180, f - 12)); end = 5.2f; }
-            if (c == 7) { Put(w, 45, 13.3f, 11.2f); K(0, P(190, 50)); K(0.5, P(190, f - 8)); K(4.6, P(190, f - 8)); K(4.9, P(190, f - 32)); K(6.6, P(285, f - 32)); K(7, P(285, f - 32)); K(7.3, delegate(World q) { return new PointF(q.Pal.X, f - 26); }); K(7.5, delegate(World q) { return new PointF(q.Pal.X, f - 26); }, true); K(7.62, delegate(World q) { return new PointF(q.Pal.X + 2, f - 26); }); K(9, delegate(World q) { return new PointF(q.Pal.X + 2, f - 26); }); end = 9; }
-            Record(w, end, Path.Combine(a[0], "c" + c));
+            if (c == 5) { Put(w, 150, 15, 12.5f, 10); K(0, P(230, 50)); K(0.7, Top(0, -14)); K(0.9, Top(0, -14), true); K(1, Top(0, -14)); K(1.8, Top(0, -14)); K(1.9, P(150, 82), true); K(2.0, P(150, 82), true); K(2.4, P(235, 60), true); K(2.5, P(235, 60)); K(5, P(235, 60)); }
+            if (c == 6) { Put(w, 45, 13.3f, 11.2f); K(0, P(180, f - 40)); K(0.5, P(180, f - 12)); K(0.7, P(180, f - 12), false, 1); K(1.3, P(180, f - 12)); K(1.7, P(180, f - 12), false, -1); K(2.8, P(180, f - 12)); K(5.2, P(180, f - 12)); end = 3.2f; }
+            if (c == 7) { Put(w, 45, 13.3f, 11.2f); K(0, P(190, 50)); K(0.5, P(190, f - 8)); K(3.9, P(190, f - 8)); K(4.1, P(190, f - 32)); K(5.1, P(262, f - 32)); K(5.3, P(262, f - 32)); K(5.5, delegate(World q) { return new PointF(q.Pal.X, f - 26); }); K(5.65, delegate(World q) { return new PointF(q.Pal.X, f - 26); }, true); K(5.75, delegate(World q) { return new PointF(q.Pal.X + 2, f - 26); }); K(9, delegate(World q) { return new PointF(q.Pal.X + 2, f - 26); }); end = 6.5f; }
+            float[] from = { 0, 1, 0.4f, 2.9f, 0.6f, 0.5f, 2.0f }; if (c == 1) end = 2.6f; if (c == 2) end = 3.1f; if (c == 4) end = 4.5f; if (c == 5) end = 3.1f;
+            Record(w, from[c - 1], end, Path.Combine(a[0], "c" + c));
         }
     }
-    static void Record(World w, float end, string dir) {
-        Directory.CreateDirectory(dir); Painter p = new Painter(S); PointF last = keys[0].At(w); float vx = 0, vy = 0; bool was = false;
+    static void Record(World w, float start, float end, string dir) {
+        Directory.CreateDirectory(dir); Painter p = new Painter(S); PointF last = keys[0].At(w); float vx = 0, vy = 0; bool was = false; int shot = 0;
         Input n = new Input(); n.X = last.X; n.Y = last.Y; for (int i = 0; i < 1500; i++) w.Step(1 / 60f, n, false);
         if (keys.Count > 0) using (Bitmap b = new Bitmap((int)(W * S), (int)(H * S), System.Drawing.Imaging.PixelFormat.Format32bppPArgb)) using (Graphics g = Graphics.FromImage(b))
         for (int f = 0; f / 60f < end; f++) {
@@ -46,10 +47,10 @@ static class Clips {
             vx += ((c.X - last.X) * 60 - vx) * 0.37f; vy += ((c.Y - last.Y) * 60 - vy) * 0.37f; last = c;
             n = new Input(); n.X = c.X; n.Y = c.Y; n.VX = vx; n.VY = vy; n.Down = keys[i].Down; n.Pressed = n.Down && !was; was = n.Down; if (keys[i].Wheel != 0 && f % 9 == 0) n.Wheel = keys[i].Wheel;
             w.Step(1 / 120f, n, true); n.Pressed = false; n.Wheel = 0; w.Step(1 / 120f, n, true);
-            if (f % 3 != 0) continue;
+            if (f % 3 != 0 || t < start - 0.001f) continue;
             g.Clear(Color.FromArgb(0x1a, 0x1a, 0x1a)); p.Draw(g, w); Stack s;
             if (w.Dragging || w.Hit(c.X, c.Y, out s) > 0) Hand(g, w.Dragging || n.Down, c.X * S, c.Y * S); else Arrow(g, c.X * S, c.Y * S);
-            b.Save(Path.Combine(dir, (f / 3).ToString("000") + ".png"));
+            b.Save(Path.Combine(dir, (shot++).ToString("000") + ".png"));
         }
     }
     static void Arrow(Graphics g, float x, float y) {

@@ -6,7 +6,7 @@
 
 ## [⬇ DesktopSnowman.exe 내려받기](https://github.com/Davinnnnnnnnn/snowman/raw/main/DesktopSnowman.exe)
 
-내려받아 더블클릭하면 바로 켜집니다. 설치도, 관리자 권한도 필요 없습니다. (Windows 10·11)
+내려받아 더블클릭하면 바로 켜집니다. 설치도, 관리자 권한도 필요 없습니다. (Windows 10·11 전용, **Mac에서는 실행되지 않습니다.**)
 
 **끄기:** 시계 옆 `^` 안의 눈사람 아이콘을 우클릭하고 **끝내기**를 누르거나, exe를 한 번 더 실행하세요.
 
@@ -38,7 +38,7 @@
 
 ## English
 
-Snow piles up along the bottom of your Windows desktop. Sweep it with the cursor to roll snowballs, then stack them into snowmen. Download the exe above and double-click it; no install needed. To quit, right-click the snowman icon near the clock, or run the exe again. If SmartScreen appears, that is because the file is not code-signed: choose **More info → Run anyway** only if you got it from this page. It never connects to the internet and collects nothing.
+Snow piles up along the bottom of your Windows desktop. Sweep it with the cursor to roll snowballs, then stack them into snowmen. Download the exe above and double-click it; no install needed. Windows only, it does not run on Mac. To quit, right-click the snowman icon near the clock, or run the exe again. If SmartScreen appears, that is because the file is not code-signed: choose **More info → Run anyway** only if you got it from this page. It never connects to the internet and collects nothing.
 
 ---
 
